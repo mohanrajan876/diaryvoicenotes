@@ -1,0 +1,6 @@
+{
+  "name": "Diary Voice Notes",
+  "description": "Your Voice. Your Story. Your Lifetime Memories. Speak your day and preserve voice recordings as written diaries, AI-crafted stories, and heirloom memory videos.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
